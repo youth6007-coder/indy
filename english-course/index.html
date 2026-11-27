@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speak Up English | 말하는 영어를 위한 강의</title>
+  <meta name="description" content="회화, 비즈니스, 시험 대비까지. 수준별 영어 강의를 소개합니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">Speak<span>Up</span></a>
+      <nav class="nav" id="nav" aria-label="주 메뉴">
+        <a href="#courses">강의</a>
+        <a href="#method">학습 방식</a>
+        <a href="#teachers">강사진</a>
+        <a href="#reviews">수강 후기</a>
+        <a href="#pricing">수강료</a>
+        <a href="#faq">FAQ</a>
+        <a href="#apply" class="btn btn--small">무료 상담</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow">2027 봄학기 모집 중</p>
+          <h1>읽고 듣기만 하던 영어,<br />이제 <span class="highlight" id="typed">말해보세요</span></h1>
+          <p class="hero__desc">원어민·한국인 강사가 함께하는 수준별 소그룹 강의.<br />하루 30분, 12주 안에 입이 트이는 경험을 만듭니다.</p>
+          <div class="hero__actions">
+            <a href="#courses" class="btn">강의 둘러보기</a>
+            <a href="#level-test" class="btn btn--ghost">3분 레벨 테스트</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong data-count="12400">0</strong><span>누적 수강생</span></li>
+            <li><strong data-count="96" data-suffix="%">0</strong><span>수강 만족도</span></li>
+            <li><strong data-count="38">0</strong><span>개설 강의</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="bubble bubble--1">How was your weekend?</div>
+          <div class="bubble bubble--2">It was great! I went hiking 🏔️</div>
+          <div class="bubble bubble--3">Nice! Where did you go?</div>
+          <div class="hero__card">
+            <p class="hero__card-label">오늘의 표현</p>
+            <p class="hero__card-en">"I'm on the fence."</p>
+            <p class="hero__card-ko">아직 결정을 못 했어요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 강의 목록 -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Courses</p>
+          <h2>목표에 맞는 강의를 고르세요</h2>
+          <p>입문부터 고급까지, 목적별로 나눈 강의입니다.</p>
+        </div>
+        <div class="filters reveal" role="tablist" aria-label="강의 분류">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">전체</button>
+          <button class="filter" data-filter="conversation" role="tab" aria-selected="false">회화</button>
+          <button class="filter" data-filter="business" role="tab" aria-selected="false">비즈니스</button>
+          <button class="filter" data-filter="exam" role="tab" aria-selected="false">시험 대비</button>
+          <button class="filter" data-filter="kids" role="tab" aria-selected="false">주니어</button>
+        </div>
+        <div class="course-grid" id="courseGrid"></div>
+      </div>
+    </section>
+
+    <!-- 학습 방식 -->
+    <section class="section section--tint" id="method">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>12주, 이렇게 진행됩니다</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>레벨 진단</h3>
+            <p>말하기·듣기 1:1 진단으로 지금 수준과 약점을 찾습니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>소그룹 수업</h3>
+            <p>최대 6명. 수업 시간의 70%를 직접 말하는 데 씁니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>매일 복습 과제</h3>
+            <p>녹음 과제에 강사가 24시간 안에 발음·문장 피드백을 줍니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>성과 리포트</h3>
+            <p>4주마다 변화를 수치로 보여주고 다음 목표를 함께 정합니다.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 레벨 테스트 -->
+    <section class="section" id="level-test">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow">Level test</p>
+          <h2>3분 레벨 테스트</h2>
+          <p>5문제를 풀면 맞는 강의를 추천해드려요.</p>
+        </div>
+        <div class="quiz reveal" id="quiz">
+          <div class="quiz__progress"><div class="quiz__bar" id="quizBar"></div></div>
+          <div id="quizBody"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 강사진 -->
+    <section class="section section--tint" id="teachers">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Teachers</p>
+          <h2>함께할 강사진</h2>
+        </div>
+        <div class="teacher-grid">
+          <article class="teacher reveal">
+            <div class="teacher__avatar" style="--c1:#ff8a5b;--c2:#ffcf5b">EM</div>
+            <h3>Emily Carter</h3>
+            <p class="teacher__role">회화 · 발음 담당</p>
+            <p>미국 출신, TESOL 자격. 10년간 한국 성인 학습자를 가르쳤습니다.</p>
+          </article>
+          <article class="teacher reveal">
+            <div class="teacher__avatar" style="--c1:#4f7cff;--c2:#7be0ff">김</div>
+            <h3>김지훈</h3>
+            <p class="teacher__role">비즈니스 영어 담당</p>
+            <p>외국계 기업 12년 근무. 회의·이메일·발표 실전 표현을 다룹니다.</p>
+          </article>
+          <article class="teacher reveal">
+            <div class="teacher__avatar" style="--c1:#21c08b;--c2:#b6f36a">DA</div>
+            <h3>Daniel Brooks</h3>
+            <p class="teacher__role">스피킹 시험 담당</p>
+            <p>영국 출신. OPIc·IELTS 스피킹 채점 기준에 맞춘 훈련을 진행합니다.</p>
+          </article>
+          <article class="teacher reveal">
+            <div class="teacher__avatar" style="--c1:#b06bff;--c2:#ff7bd5">박</div>
+            <h3>박서연</h3>
+            <p class="teacher__role">문법 · 토익 담당</p>
+            <p>영어교육 석사. 헷갈리는 문법을 회화 예문으로 풀어 설명합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 후기 -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Reviews</p>
+          <h2>수강생 후기</h2>
+        </div>
+        <div class="slider reveal">
+          <button class="slider__btn slider__btn--prev" id="prevReview" aria-label="이전 후기">‹</button>
+          <div class="slider__viewport">
+            <div class="slider__track" id="reviewTrack">
+              <blockquote class="review">
+                <p class="review__stars">★★★★★</p>
+                <p>"해외 출장 가서 처음으로 통역 없이 미팅을 끝냈어요. 회의 표현을 상황별로 연습한 게 컸습니다."</p>
+                <footer>— 이○○ 님 · 비즈니스 회화 수강</footer>
+              </blockquote>
+              <blockquote class="review">
+                <p class="review__stars">★★★★★</p>
+                <p>"OPIc IM2에서 IH로 올랐습니다. 녹음 과제 피드백이 정말 꼼꼼했어요."</p>
+                <footer>— 정○○ 님 · OPIc 집중반 수강</footer>
+              </blockquote>
+              <blockquote class="review">
+                <p class="review__stars">★★★★★</p>
+                <p>"영어만 나오면 얼어붙었는데, 6명 소그룹이라 부담 없이 말할 수 있었어요."</p>
+                <footer>— 최○○ 님 · 기초 회화 수강</footer>
+              </blockquote>
+              <blockquote class="review">
+                <p class="review__stars">★★★★☆</p>
+                <p>"아이가 수업 날을 기다려요. 게임처럼 진행해서 영어를 놀이로 받아들입니다."</p>
+                <footer>— 한○○ 님 학부모 · 주니어 스피킹</footer>
+              </blockquote>
+            </div>
+          </div>
+          <button class="slider__btn slider__btn--next" id="nextReview" aria-label="다음 후기">›</button>
+          <div class="slider__dots" id="reviewDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 수강료 -->
+    <section class="section section--tint" id="pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2>수강료</h2>
+          <div class="billing-toggle">
+            <span>월 결제</span>
+            <button class="switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="12주 일시불 할인 보기"><span></span></button>
+            <span>12주 일시불 <em>15% 할인</em></span>
+          </div>
+        </div>
+        <div class="price-grid">
+          <article class="price reveal">
+            <h3>Basic</h3>
+            <p class="price__desc">온라인 녹화 강의</p>
+            <p class="price__amount"><strong data-monthly="49000" data-full="124950">49,000</strong><span class="price__unit">원 / 월</span></p>
+            <ul>
+              <li>전 강의 녹화본 무제한</li>
+              <li>주간 단어·표현 자료</li>
+              <li>커뮤니티 Q&amp;A</li>
+            </ul>
+            <a href="#apply" class="btn btn--ghost btn--block" data-plan="Basic">선택하기</a>
+          </article>
+          <article class="price price--featured reveal">
+            <p class="price__badge">가장 많이 선택</p>
+            <h3>Standard</h3>
+            <p class="price__desc">주 2회 소그룹 라이브</p>
+            <p class="price__amount"><strong data-monthly="189000" data-full="481950">189,000</strong><span class="price__unit">원 / 월</span></p>
+            <ul>
+              <li>Basic 전체 포함</li>
+              <li>주 2회 라이브 수업 (최대 6명)</li>
+              <li>녹음 과제 24시간 피드백</li>
+              <li>4주 성과 리포트</li>
+            </ul>
+            <a href="#apply" class="btn btn--block" data-plan="Standard">선택하기</a>
+          </article>
+          <article class="price reveal">
+            <h3>Premium</h3>
+            <p class="price__desc">1:1 집중 코칭</p>
+            <p class="price__amount"><strong data-monthly="390000" data-full="994500">390,000</strong><span class="price__unit">원 / 월</span></p>
+            <ul>
+              <li>Standard 전체 포함</li>
+              <li>주 2회 1:1 수업</li>
+              <li>개인 맞춤 커리큘럼</li>
+              <li>시험·면접 모의 테스트</li>
+            </ul>
+            <a href="#apply" class="btn btn--ghost btn--block" data-plan="Premium">선택하기</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>자주 묻는 질문</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>완전 초보도 들을 수 있나요?</summary>
+            <p>네. 알파벳과 기초 단어만 알면 '기초 회화' 강의부터 시작할 수 있습니다. 레벨 진단 후 반을 배정합니다.</p>
+          </details>
+          <details>
+            <summary>수업을 놓치면 어떻게 하나요?</summary>
+            <p>모든 라이브 수업은 녹화되어 당일 밤에 올라갑니다. 월 2회까지 다른 시간대 반으로 보강 참여도 가능합니다.</p>
+          </details>
+          <details>
+            <summary>환불 규정이 궁금합니다.</summary>
+            <p>첫 수업 전에는 전액 환불, 이후에는 남은 기간에 비례해 환불합니다. 일시불 결제는 할인 전 금액 기준으로 계산합니다.</p>
+          </details>
+          <details>
+            <summary>수업은 어떤 도구로 진행되나요?</summary>
+            <p>PC·모바일 브라우저에서 바로 접속하는 화상 강의실을 씁니다. 별도 프로그램 설치는 필요 없습니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 신청 -->
+    <section class="section section--cta" id="apply">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow">Free consultation</p>
+          <h2>무료 상담 신청</h2>
+          <p>남겨주시면 하루 안에 연락드려 레벨 진단 일정을 잡아드립니다.</p>
+        </div>
+        <form class="form reveal" id="applyForm" novalidate>
+          <div class="form__row">
+            <label for="name">이름</label>
+            <input id="name" name="name" type="text" placeholder="홍길동" required />
+            <p class="form__error"></p>
+          </div>
+          <div class="form__row">
+            <label for="phone">연락처</label>
+            <input id="phone" name="phone" type="tel" placeholder="010-1234-5678" required />
+            <p class="form__error"></p>
+          </div>
+          <div class="form__row">
+            <label for="course">관심 강의</label>
+            <select id="course" name="course" required>
+              <option value="">선택해주세요</option>
+            </select>
+            <p class="form__error"></p>
+          </div>
+          <div class="form__row">
+            <label for="plan">희망 요금제</label>
+            <select id="plan" name="plan">
+              <option>Basic</option>
+              <option selected>Standard</option>
+              <option>Premium</option>
+            </select>
+          </div>
+          <div class="form__row form__row--full">
+            <label for="message">하고 싶은 말 (선택)</label>
+            <textarea id="message" name="message" rows="3" placeholder="영어를 배우려는 목적, 희망 시간대 등을 적어주세요."></textarea>
+          </div>
+          <label class="form__check">
+            <input type="checkbox" id="agree" required /> 개인정보 수집·이용에 동의합니다.
+          </label>
+          <button type="submit" class="btn btn--block">상담 신청하기</button>
+          <p class="form__success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo">Speak<span>Up</span></a>
+      <p>© 2026 SpeakUp English. 예시용 웹사이트입니다.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="맨 위로">↑</button>
+
+  <!-- 강의 상세 모달 -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="닫기">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

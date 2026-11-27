@@ -1,0 +1,75 @@
+/* 기본: 색 · 글꼴 · 공통 요소 */
+:root {
+  --green-900: #13302a;
+  --green-800: #1c4239;
+  --green-700: #245246;
+  --green-100: #e6efe9;
+  --cream: #faf7f0;
+  --paper: #ffffff;
+  --ink: #1d2422;
+  --muted: #5d6865;
+  --line: #e3e0d6;
+  --amber: #e9a23b;
+  --amber-dark: #b8761a;
+  --red: #c2412d;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(19, 48, 42, 0.08);
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.7;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, h4 { line-height: 1.35; margin: 0 0 .6em; letter-spacing: -0.02em; }
+p { margin: 0 0 1em; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 16px; top: 16px; z-index: 999; background: var(--paper); padding: 8px 14px; border-radius: 8px; }
+
+.container { width: min(1140px, 100% - 40px); margin-inline: auto; }
+.container--narrow { width: min(820px, 100% - 40px); margin-inline: auto; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: .85rem; font-weight: 700;
+  color: var(--amber-dark);
+  letter-spacing: .04em;
+  margin-bottom: .8em;
+}
+.muted { color: var(--muted); }
+.note { font-size: .86rem; color: var(--muted); }
+
+/* 섹션 */
+.section { padding: 96px 0; }
+.section--white { background: var(--paper); }
+.section--mint { background: var(--green-100); }
+.section--tight { padding: 64px 0; }
+.section__head { text-align: center; max-width: 700px; margin: 0 auto 48px; }
+.section__head--left { text-align: left; margin-left: 0; }
+.section__head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; color: var(--green-900); }
+.section__sub { color: var(--muted); }
+
+/* 등장 애니메이션 */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+.no-js .reveal { opacity: 1; transform: none; }
+
+@media (max-width: 760px) {
+  .section { padding: 68px 0; }
+  .section--tight { padding: 48px 0; }
+}

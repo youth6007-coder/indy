@@ -1,0 +1,52 @@
+<!--
+path: calendar.html
+nav: calendar
+title: 학원 세무 일정
+desc: 학원·교습소 원장님이 1년 동안 챙겨야 할 세무 일정. 원천세, 사업장현황신고, 지급명세서, 종합소득세, 중간예납까지 월별로 정리했습니다.
+scripts: schedule-data, calendar
+eyebrow: 학원 세무 캘린더
+heroTitle: 1년 동안 놓치면 안 되는 일정
+heroLead: 월을 누르면 그 달에 할 일과 준비할 자료가 나옵니다. 기한이 토요일 · 공휴일이면 다음 영업일로 미뤄집니다.
+crumbs: 세무 일정
+-->
+    <section class="section">
+      <div class="container">
+        <div class="legend"><span>중요 일정이 있는 달</span><span class="l-now">이번 달</span></div>
+        <div class="months reveal" role="tablist" aria-label="월 선택" id="months"></div>
+        <div class="month-panel reveal" id="monthPanel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">한눈에 보기</p>
+          <h2>학원 연간 주요 신고</h2>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="table">
+            <thead><tr><th>시기</th><th>신고 · 납부</th><th>대상</th><th>관련 업무</th></tr></thead>
+            <tbody>
+              <tr><th>매월 10일</th><td>원천세 신고 · 납부</td><td>강사 · 직원에게 급여 · 강사료를 준 학원</td><td><a class="link-arrow" href="services/payroll.html">원천세</a></td></tr>
+              <tr><th>매월 말일</th><td>간이지급명세서 (사업소득)</td><td>프리랜서 강사료를 준 학원</td><td><a class="link-arrow" href="services/payroll.html">원천세</a></td></tr>
+              <tr><th>2월 10일</th><td>사업장현황신고</td><td>개인 학원 · 교습소 (면세사업자)</td><td><a class="link-arrow" href="services/business-report.html">사업장현황신고</a></td></tr>
+              <tr><th>3월 10일</th><td>지급명세서 제출</td><td>근로 · 퇴직 · 사업소득을 지급한 학원</td><td><a class="link-arrow" href="services/payroll.html">원천세</a></td></tr>
+              <tr><th>3월 31일</th><td>법인세 신고</td><td>12월 결산 법인 학원 (성실신고확인 법인은 4월 30일)</td><td><a class="link-arrow" href="services/incorporation.html">법인</a></td></tr>
+              <tr><th>5월 31일</th><td>종합소득세 신고 · 납부</td><td>개인 학원 원장님</td><td><a class="link-arrow" href="services/income-tax.html">종합소득세</a></td></tr>
+              <tr><th>6월 30일</th><td>종합소득세 (성실신고확인)</td><td>교육서비스업 수입금액 5억 원 이상</td><td><a class="link-arrow" href="services/income-tax.html">종합소득세</a></td></tr>
+              <tr><th>8월 31일</th><td>법인세 중간예납</td><td>12월 결산 법인 학원</td><td><a class="link-arrow" href="services/incorporation.html">법인</a></td></tr>
+              <tr><th>11월 30일</th><td>종합소득세 중간예납</td><td>고지서를 받은 개인 학원</td><td><a class="link-arrow" href="services/income-tax.html">종합소득세</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" style="margin-top:14px">근거: 소득세법 §65, §70, §70의2, §78, §128, §164, §164의3, 법인세법 §60, §63 (2026.11. 시행 기준). 부가가치세 신고(1월 · 7월 25일)는 과세 매출이 함께 있는 학원만 해당합니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="callout reveal">
+          <p><strong>일정 알림을 받고 싶다면</strong><br />기장을 맡기시면 매달 신고 일정과 필요한 자료를 미리 알려 드립니다. 원장님은 요청한 자료만 보내 주시면 됩니다.</p>
+        </div>
+      </div>
+    </section>

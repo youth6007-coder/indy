@@ -1,0 +1,98 @@
+<!--
+path: tools.html
+nav: tools
+title: 계산기 · 자가진단
+desc: 학원 원장님을 위한 무료 도구. 강사료 3.3% 원천징수 계산기, 강사 근로자 여부 자가진단, 사업장현황신고 준비물 체크리스트.
+scripts: calculator, checklist
+eyebrow: 바로 써 보는 도구
+heroTitle: 계산기 · 자가진단
+heroLead: 상담 전에 직접 확인해 보세요. 입력한 내용은 어디에도 전송되지 않습니다.
+crumbs: 계산기 · 자가진단
+heroExtra: <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn btn--sm" href="#calc-section">원천징수 계산기</a><a class="btn btn--sm btn--ghost" href="#quiz-section">강사 근로자 자가진단</a><a class="btn btn--sm btn--ghost" href="#prep-section">사업장현황신고 준비물</a></div>
+-->
+    <section class="section" id="calc-section">
+      <div class="container tool">
+        <div class="tool__copy reveal">
+          <p class="eyebrow">도구 1 · 계산기</p>
+          <h2>강사료 원천징수 계산기</h2>
+          <p>프리랜서(사업소득) 강사에게 강사료를 줄 때는 소득세 3%와 지방소득세 0.3%(소득세의 10%)를 떼고 지급합니다. 뗀 세금은 다음 달 10일까지 신고 · 납부합니다.</p>
+          <ul class="check-list">
+            <li><strong>세전 금액 기준</strong>: 약속한 강사료에서 세금을 뗀 실수령액을 계산합니다.</li>
+            <li><strong>실수령액 기준</strong>: “손에 300만 원”처럼 실수령액을 정했을 때 세전 금액을 거꾸로 계산합니다.</li>
+          </ul>
+          <p class="note">※ 근로자에 해당하는 강사는 근로소득 간이세액표가 적용되므로 이 계산과 다릅니다.<br />근거: 소득세법 §129①3호, 지방세법 §103의13 (2026.11. 시행 기준)</p>
+        </div>
+        <form class="card reveal" id="calcForm" onsubmit="return false;">
+          <div class="toggle" role="radiogroup" aria-label="계산 기준">
+            <label><input type="radio" name="mode" value="gross" checked /> <span>세전 금액 기준</span></label>
+            <label><input type="radio" name="mode" value="net" /> <span>실수령액 기준</span></label>
+          </div>
+          <label class="field">
+            <span id="amountLabel">세전 강사료 (원)</span>
+            <input type="text" inputmode="numeric" id="amount" placeholder="예: 3,000,000" autocomplete="off" />
+          </label>
+          <dl class="result">
+            <div><dt>세전 지급액</dt><dd id="rGross">0원</dd></div>
+            <div><dt>소득세 (3%)</dt><dd id="rTax">0원</dd></div>
+            <div><dt>지방소득세 (0.3%)</dt><dd id="rLocal">0원</dd></div>
+            <div class="result__total"><dt>강사 실수령액</dt><dd id="rNet">0원</dd></div>
+          </dl>
+          <p class="note">세액은 10원 미만을 절사한 단순 계산입니다.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--white" id="quiz-section">
+      <div class="container tool">
+        <div class="tool__copy reveal">
+          <p class="eyebrow">도구 2 · 자가진단</p>
+          <h2>우리 강사, 근로자일까?</h2>
+          <p>국세청은 계약서 이름이 아니라 실제 근무 방식을 종합해서 근로소득인지 사업소득인지 판단합니다. 강사 한 분을 떠올리고 답해 보세요.</p>
+          <p>‘예’가 많을수록 근로자로 볼 가능성이 커집니다. 근로자로 보면 원천세뿐 아니라 4대보험 · 퇴직금 문제도 함께 생깁니다.</p>
+          <p class="note">※ 참고용 진단이며 법적 판단이 아닙니다. 판단 요소는 소득세과-0673(2011.8.2.) 등 국세청 해석을 바탕으로 정리했습니다.</p>
+          <a class="link-arrow" href="services/payroll.html">강사 원천세 · 4대보험 업무 보기</a>
+        </div>
+        <div class="card quiz reveal" id="quiz">
+          <ol>
+            <li><span class="q">출근 · 퇴근 시간이 학원에서 정해져 있나요?</span><div class="yn chips"><label><input type="radio" name="q1" value="y" /><span>예</span></label><label><input type="radio" name="q1" value="n" /><span>아니요</span></label></div></li>
+            <li><span class="q">배정된 수업을 강사가 거절하기 어렵나요?</span><div class="yn chips"><label><input type="radio" name="q2" value="y" /><span>예</span></label><label><input type="radio" name="q2" value="n" /><span>아니요</span></label></div></li>
+            <li><span class="q">수업 내용 · 진도 · 교재를 학원이 구체적으로 정해 주나요?</span><div class="yn chips"><label><input type="radio" name="q3" value="y" /><span>예</span></label><label><input type="radio" name="q3" value="n" /><span>아니요</span></label></div></li>
+            <li><span class="q">강의 외에 상담 · 관리 · 회의 같은 업무도 해야 하나요?</span><div class="yn chips"><label><input type="radio" name="q4" value="y" /><span>예</span></label><label><input type="radio" name="q4" value="n" /><span>아니요</span></label></div></li>
+            <li><span class="q">학원 복무규정(지각 · 결근 시 불이익 등)을 따라야 하나요?</span><div class="yn chips"><label><input type="radio" name="q5" value="y" /><span>예</span></label><label><input type="radio" name="q5" value="n" /><span>아니요</span></label></div></li>
+            <li><span class="q">수업 시수와 관계없이 매달 정해진 금액을 받나요?</span><div class="yn chips"><label><input type="radio" name="q6" value="y" /><span>예</span></label><label><input type="radio" name="q6" value="n" /><span>아니요</span></label></div></li>
+            <li><span class="q">다른 학원에서 강의하는 것이 사실상 금지되어 있나요?</span><div class="yn chips"><label><input type="radio" name="q7" value="y" /><span>예</span></label><label><input type="radio" name="q7" value="n" /><span>아니요</span></label></div></li>
+          </ol>
+          <div class="quiz__result" id="quizResult" aria-live="polite">
+            <strong></strong>
+            <div class="meter"><i id="quizMeter"></i></div>
+            <p class="muted" style="margin:0"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="prep-section">
+      <div class="container tool">
+        <div class="tool__copy reveal">
+          <p class="eyebrow">도구 3 · 체크리스트</p>
+          <h2>사업장현황신고 준비물</h2>
+          <p>매년 2월 10일 사업장현황신고 전에 챙겨야 할 자료입니다. 체크한 내용은 이 브라우저에만 저장되어, 다음에 열어도 그대로 남아 있습니다.</p>
+          <a class="link-arrow" href="services/business-report.html">사업장현황신고 업무 보기</a>
+        </div>
+        <div class="card reveal">
+          <p class="progress-text" id="prepProgress" aria-live="polite"></p>
+          <ul class="prep-list" id="prepList">
+            <li><label><input type="checkbox" value="card" /><span>카드 매출 내역<small>카드사 · 결제대행(PG)사 연간 매출</small></span></label></li>
+            <li><label><input type="checkbox" value="cashreceipt" /><span>현금영수증 발급 내역<small>홈택스에서 조회 가능</small></span></label></li>
+            <li><label><input type="checkbox" value="bank" /><span>수강료 입금 계좌 거래내역<small>1월 1일 ~ 12월 31일</small></span></label></li>
+            <li><label><input type="checkbox" value="cash" /><span>현금 수강료 기록<small>현금영수증을 발급하지 않은 현금 포함</small></span></label></li>
+            <li><label><input type="checkbox" value="refund" /><span>환불 내역<small>중도 퇴원 · 수강 취소</small></span></label></li>
+            <li><label><input type="checkbox" value="invoice" /><span>받은 계산서 · 세금계산서<small>교재 · 인테리어 · 임차료 등</small></span></label></li>
+            <li><label><input type="checkbox" value="rent" /><span>임대차계약서<small>보증금 · 월세 · 관리비</small></span></label></li>
+            <li><label><input type="checkbox" value="payroll" /><span>연간 인건비 총액<small>근로자 급여 + 강사료</small></span></label></li>
+            <li><label><input type="checkbox" value="taxable" /><span>과세 매출 여부 확인<small>교구 · 문구 등 수업료 외 판매가 있었는지</small></span></label></li>
+          </ul>
+          <button type="button" class="btn btn--line btn--sm" id="prepReset" style="margin-top:16px">모두 지우기</button>
+        </div>
+      </div>
+    </section>
